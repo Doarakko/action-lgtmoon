@@ -1,8 +1,7 @@
 import * as core from '@actions/core';
 import { getInput, setFailed } from '@actions/core';
-import { context } from '@actions/github';
 import { Octokit } from '@octokit/core';
-import fetch from 'node-fetch';
+import { context } from './context.js';
 
 async function run() {
   try {
